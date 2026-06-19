@@ -1,0 +1,1 @@
+{"callee4-test/inputs/simplemodule.js-16-20":{"impacted":["test/unit_tests/functioncallnestedrequiremodulenoargs.js"]},"callee2-test/inputs/simplemodule.js-6-10":{"impacted":["callee4-test/inputs/simplemodule.js-16-20"]},"callee3-test/inputs/simplemodule.js-11-15":{"impacted":["callee2-test/inputs/simplemodule.js-6-10"]}}

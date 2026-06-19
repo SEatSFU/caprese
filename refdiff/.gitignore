@@ -1,0 +1,10 @@
+/build/
+/.gradle/
+
+.project
+/data/*
+/refdiff-berkak/data/*
+
+.vscode
+.settings
+
